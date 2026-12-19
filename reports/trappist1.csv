@@ -1,0 +1,22 @@
+planet,equilibrium_k,equilibrium_c,err_minus_k,err_plus_k,group,reviewed,eligible,matches,sample_overlap_pct,matching_strains,status
+TRAPPIST-1 b,397.60,124.45,-3.80,3.80,Psychrophiles,3,2,0,0.0,,exploratory
+TRAPPIST-1 b,397.60,124.45,-3.80,3.80,Hyperthermophiles,3,3,0,0.0,,exploratory
+TRAPPIST-1 b,397.60,124.45,-3.80,3.80,Mesophiles,5,2,0,0.0,,exploratory
+TRAPPIST-1 c,339.70,66.55,-3.30,3.30,Psychrophiles,3,2,0,0.0,,exploratory
+TRAPPIST-1 c,339.70,66.55,-3.30,3.30,Hyperthermophiles,3,3,2,66.67,Thermococcus kodakarensis KOD1 | Thermococcus gammatolerans EJ3,exploratory
+TRAPPIST-1 c,339.70,66.55,-3.30,3.30,Mesophiles,5,2,0,0.0,,exploratory
+TRAPPIST-1 d,286.20,13.05,-2.80,2.80,Psychrophiles,3,2,1,50.0,Psychrobacter arcticus 273-4,exploratory
+TRAPPIST-1 d,286.20,13.05,-2.80,2.80,Hyperthermophiles,3,3,0,0.0,,exploratory
+TRAPPIST-1 d,286.20,13.05,-2.80,2.80,Mesophiles,5,2,0,0.0,,exploratory
+TRAPPIST-1 e,249.70,-23.45,-2.40,2.40,Psychrophiles,3,2,0,0.0,,exploratory
+TRAPPIST-1 e,249.70,-23.45,-2.40,2.40,Hyperthermophiles,3,3,0,0.0,,exploratory
+TRAPPIST-1 e,249.70,-23.45,-2.40,2.40,Mesophiles,5,2,0,0.0,,exploratory
+TRAPPIST-1 f,217.70,-55.45,-2.10,2.10,Psychrophiles,3,2,0,0.0,,exploratory
+TRAPPIST-1 f,217.70,-55.45,-2.10,2.10,Hyperthermophiles,3,3,0,0.0,,exploratory
+TRAPPIST-1 f,217.70,-55.45,-2.10,2.10,Mesophiles,5,2,0,0.0,,exploratory
+TRAPPIST-1 g,197.30,-75.85,-1.90,1.90,Psychrophiles,3,2,0,0.0,,exploratory
+TRAPPIST-1 g,197.30,-75.85,-1.90,1.90,Hyperthermophiles,3,3,0,0.0,,exploratory
+TRAPPIST-1 g,197.30,-75.85,-1.90,1.90,Mesophiles,5,2,0,0.0,,exploratory
+TRAPPIST-1 h,171.70,-101.45,-1.70,1.70,Psychrophiles,3,2,0,0.0,,exploratory
+TRAPPIST-1 h,171.70,-101.45,-1.70,1.70,Hyperthermophiles,3,3,0,0.0,,exploratory
+TRAPPIST-1 h,171.70,-101.45,-1.70,1.70,Mesophiles,5,2,0,0.0,,exploratory

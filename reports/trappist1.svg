@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="894" viewBox="0 0 1140 894" font-family="Arial, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">TRAPPIST-1 equilibrium temperatures and terrestrial growth ranges</title>
+<desc id="desc">Each cell compares one planet with one reviewed strain. The final section lists exclusions. Class totals use eligible strains only.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<text x="38" y="40" font-size="14" fill="#006e68" font-weight="700" text-anchor="start">TRAPPIST-1    /    THERMAL REFERENCE A</text>
+<text x="38" y="84" font-size="29" fill="#132f42" font-weight="700" text-anchor="start">Which growth ranges contain each planet’s temperature estimate?</text>
+<text x="38" y="118" font-size="17" fill="#466076" font-weight="400" text-anchor="start">Each column uses a nominal equilibrium temperature (°C). Fractions count matches among eligible strains in this sample.</text>
+<text x="38" y="187" font-size="13" fill="#466076" font-weight="700" text-anchor="start">STRAIN  /  STUDY LINK</text>
+<text x="343" y="187" font-size="13" fill="#466076" font-weight="700" text-anchor="start">RANGE (°C)</text>
+<text x="518" y="159" font-size="20" fill="#132f42" font-weight="700" text-anchor="middle">b</text>
+<text x="518" y="187" font-size="16" fill="#132f42" font-weight="400" text-anchor="middle">124.45</text>
+<text x="610" y="159" font-size="20" fill="#132f42" font-weight="700" text-anchor="middle">c</text>
+<text x="610" y="187" font-size="16" fill="#132f42" font-weight="400" text-anchor="middle">66.55</text>
+<text x="702" y="159" font-size="20" fill="#132f42" font-weight="700" text-anchor="middle">d</text>
+<text x="702" y="187" font-size="16" fill="#132f42" font-weight="400" text-anchor="middle">13.05</text>
+<text x="794" y="159" font-size="20" fill="#132f42" font-weight="700" text-anchor="middle">e</text>
+<text x="794" y="187" font-size="16" fill="#132f42" font-weight="400" text-anchor="middle">−23.45</text>
+<text x="886" y="159" font-size="20" fill="#132f42" font-weight="700" text-anchor="middle">f</text>
+<text x="886" y="187" font-size="16" fill="#132f42" font-weight="400" text-anchor="middle">−55.45</text>
+<text x="978" y="159" font-size="20" fill="#132f42" font-weight="700" text-anchor="middle">g</text>
+<text x="978" y="187" font-size="16" fill="#132f42" font-weight="400" text-anchor="middle">−75.85</text>
+<text x="1070" y="159" font-size="20" fill="#132f42" font-weight="700" text-anchor="middle">h</text>
+<text x="1070" y="187" font-size="16" fill="#132f42" font-weight="400" text-anchor="middle">−101.45</text>
+<rect x="28" y="201" width="1084" height="36" fill="#132f42"/>
+<text x="38" y="225" font-size="17" fill="white" font-weight="700" text-anchor="start">Psychrophiles</text>
+<text x="518" y="225" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="610" y="225" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="702" y="225" font-size="16" fill="white" font-weight="700" text-anchor="middle">1/2</text>
+<text x="794" y="225" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="886" y="225" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="978" y="225" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="1070" y="225" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<a href="https://doi.org/10.1128/JB.01377-08"><title>Introduction - experimentally confirmed range</title>
+<text x="38" y="261" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Psychrobacter arcticus 273-4</text>
+</a>
+<text x="343" y="261" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">−10 to 28</text>
+<rect x="473" y="239" width="90" height="34" fill="#edf3f6"/>
+<text x="518" y="261" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="565" y="239" width="90" height="34" fill="#edf3f6"/>
+<text x="610" y="261" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="657" y="239" width="90" height="34" fill="#006e68"/>
+<text x="702" y="261" font-size="14" fill="white" font-weight="700" text-anchor="middle">Inside</text>
+<rect x="749" y="239" width="90" height="34" fill="#edf3f6"/>
+<text x="794" y="261" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="841" y="239" width="90" height="34" fill="#edf3f6"/>
+<text x="886" y="261" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="933" y="239" width="90" height="34" fill="#edf3f6"/>
+<text x="978" y="261" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="1025" y="239" width="90" height="34" fill="#edf3f6"/>
+<text x="1070" y="261" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<a href="https://doi.org/10.1099/ijs.0.64068-0"><title>Abstract - strain 37</title>
+<text x="38" y="297" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Psychromonas ingrahamii 37</text>
+</a>
+<text x="343" y="297" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">−12 to 10</text>
+<rect x="473" y="275" width="90" height="34" fill="#edf3f6"/>
+<text x="518" y="297" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="565" y="275" width="90" height="34" fill="#edf3f6"/>
+<text x="610" y="297" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="657" y="275" width="90" height="34" fill="#edf3f6"/>
+<text x="702" y="297" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="749" y="275" width="90" height="34" fill="#edf3f6"/>
+<text x="794" y="297" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="841" y="275" width="90" height="34" fill="#edf3f6"/>
+<text x="886" y="297" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="933" y="275" width="90" height="34" fill="#edf3f6"/>
+<text x="978" y="297" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="1025" y="275" width="90" height="34" fill="#edf3f6"/>
+<text x="1070" y="297" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="28" y="313" width="1084" height="36" fill="#132f42"/>
+<text x="38" y="337" font-size="17" fill="white" font-weight="700" text-anchor="start">Mesophiles</text>
+<text x="518" y="337" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="610" y="337" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="702" y="337" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="794" y="337" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="886" y="337" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="978" y="337" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<text x="1070" y="337" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/2</text>
+<a href="https://doi.org/10.1099/ijs.0.063172-0"><title>Species description - strain EN76</title>
+<text x="38" y="373" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Nitrososphaera viennensis EN76</text>
+</a>
+<text x="343" y="373" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">28 to 47</text>
+<rect x="473" y="351" width="90" height="34" fill="#edf3f6"/>
+<text x="518" y="373" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="565" y="351" width="90" height="34" fill="#edf3f6"/>
+<text x="610" y="373" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="657" y="351" width="90" height="34" fill="#edf3f6"/>
+<text x="702" y="373" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="749" y="351" width="90" height="34" fill="#edf3f6"/>
+<text x="794" y="373" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="841" y="351" width="90" height="34" fill="#edf3f6"/>
+<text x="886" y="373" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="933" y="351" width="90" height="34" fill="#edf3f6"/>
+<text x="978" y="373" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="1025" y="351" width="90" height="34" fill="#edf3f6"/>
+<text x="1070" y="373" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<a href="https://doi.org/10.1007/s10482-014-0156-x"><title>Abstract - strain CBA1105</title>
+<text x="38" y="409" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Halapricum salinum strain CBA1105</text>
+</a>
+<text x="343" y="409" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">30 to 45</text>
+<rect x="473" y="387" width="90" height="34" fill="#edf3f6"/>
+<text x="518" y="409" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="565" y="387" width="90" height="34" fill="#edf3f6"/>
+<text x="610" y="409" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="657" y="387" width="90" height="34" fill="#edf3f6"/>
+<text x="702" y="409" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="749" y="387" width="90" height="34" fill="#edf3f6"/>
+<text x="794" y="409" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="841" y="387" width="90" height="34" fill="#edf3f6"/>
+<text x="886" y="409" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="933" y="387" width="90" height="34" fill="#edf3f6"/>
+<text x="978" y="409" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="1025" y="387" width="90" height="34" fill="#edf3f6"/>
+<text x="1070" y="409" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="28" y="425" width="1084" height="36" fill="#132f42"/>
+<text x="38" y="449" font-size="17" fill="white" font-weight="700" text-anchor="start">Hyperthermophiles</text>
+<text x="518" y="449" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/3</text>
+<text x="610" y="449" font-size="16" fill="white" font-weight="700" text-anchor="middle">2/3</text>
+<text x="702" y="449" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/3</text>
+<text x="794" y="449" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/3</text>
+<text x="886" y="449" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/3</text>
+<text x="978" y="449" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/3</text>
+<text x="1070" y="449" font-size="16" fill="white" font-weight="700" text-anchor="middle">0/3</text>
+<a href="https://doi.org/10.1155/2004/204953"><title>Species description - KOD1</title>
+<text x="38" y="485" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Thermococcus kodakarensis KOD1</text>
+</a>
+<text x="343" y="485" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">60 to 100</text>
+<rect x="473" y="463" width="90" height="34" fill="#edf3f6"/>
+<text x="518" y="485" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="565" y="463" width="90" height="34" fill="#006e68"/>
+<text x="610" y="485" font-size="14" fill="white" font-weight="700" text-anchor="middle">Inside</text>
+<rect x="657" y="463" width="90" height="34" fill="#edf3f6"/>
+<text x="702" y="485" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="749" y="463" width="90" height="34" fill="#edf3f6"/>
+<text x="794" y="485" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="841" y="463" width="90" height="34" fill="#edf3f6"/>
+<text x="886" y="485" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="933" y="463" width="90" height="34" fill="#edf3f6"/>
+<text x="978" y="485" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="1025" y="463" width="90" height="34" fill="#edf3f6"/>
+<text x="1070" y="485" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<a href="https://doi.org/10.1099/ijs.0.02503-0"><title>Abstract - strain EJ3</title>
+<text x="38" y="521" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Thermococcus gammatolerans EJ3</text>
+</a>
+<text x="343" y="521" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">55 to 95</text>
+<rect x="473" y="499" width="90" height="34" fill="#edf3f6"/>
+<text x="518" y="521" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="565" y="499" width="90" height="34" fill="#006e68"/>
+<text x="610" y="521" font-size="14" fill="white" font-weight="700" text-anchor="middle">Inside</text>
+<rect x="657" y="499" width="90" height="34" fill="#edf3f6"/>
+<text x="702" y="521" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="749" y="499" width="90" height="34" fill="#edf3f6"/>
+<text x="794" y="521" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="841" y="499" width="90" height="34" fill="#edf3f6"/>
+<text x="886" y="521" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="933" y="499" width="90" height="34" fill="#edf3f6"/>
+<text x="978" y="521" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="1025" y="499" width="90" height="34" fill="#edf3f6"/>
+<text x="1070" y="521" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<a href="https://pubmed.ncbi.nlm.nih.gov/9680332/"><title>Abstract - strain 1A</title>
+<text x="38" y="557" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Pyrolobus fumarii 1A</text>
+</a>
+<text x="343" y="557" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">90 to 113</text>
+<rect x="473" y="535" width="90" height="34" fill="#edf3f6"/>
+<text x="518" y="557" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Above</text>
+<rect x="565" y="535" width="90" height="34" fill="#edf3f6"/>
+<text x="610" y="557" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="657" y="535" width="90" height="34" fill="#edf3f6"/>
+<text x="702" y="557" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="749" y="535" width="90" height="34" fill="#edf3f6"/>
+<text x="794" y="557" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="841" y="535" width="90" height="34" fill="#edf3f6"/>
+<text x="886" y="557" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="933" y="535" width="90" height="34" fill="#edf3f6"/>
+<text x="978" y="557" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<rect x="1025" y="535" width="90" height="34" fill="#edf3f6"/>
+<text x="1070" y="557" font-size="14" fill="#466076" font-weight="400" text-anchor="middle">Below</text>
+<text x="38" y="607" font-size="20" fill="#132f42" font-weight="700" text-anchor="start">Excluded from all fractions</text>
+<a href="https://www.sciencedirect.com/science/article/pii/S0723202011801177"><title>Abstract - lower estimate is theoretical</title>
+<text x="38" y="643" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Methanococcoides burtonii DSM 6242</text>
+</a>
+<text x="395" y="643" font-size="15" fill="#466076" font-weight="400" text-anchor="start">Psychrophiles</text>
+<text x="590" y="643" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">Lower bound is theoretical</text>
+<a href="https://doi.org/10.1099/00207713-50-1-183"><title>Pages 186 and 189 - strain AX-2 deposited as DSM 12940</title>
+<text x="38" y="679" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Halorhabdus utahensis DSM 12940</text>
+</a>
+<text x="395" y="679" font-size="15" fill="#466076" font-weight="400" text-anchor="start">Mesophiles</text>
+<text x="590" y="679" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">Optimum conflicts with the class label</text>
+<a href="https://doi.org/10.1099/ijs.0.003145-0"><title>Abstract - NKSG1 optimum interval 35 to 40 C only</title>
+<text x="38" y="715" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Marinobacter santoriniensis NKSG1</text>
+</a>
+<text x="395" y="715" font-size="15" fill="#466076" font-weight="400" text-anchor="start">Mesophiles</text>
+<text x="590" y="715" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">Only an optimum interval in the abstract</text>
+<a href="https://doi.org/10.1099/ijsem.0.003018"><title>Abstract - SCSIO 08198 single growth observation at 28 C</title>
+<text x="38" y="751" font-size="15" fill="#125679" font-weight="400" text-anchor="start">Rubrobacter indicoceani SCSIO 08198</text>
+</a>
+<text x="395" y="751" font-size="15" fill="#466076" font-weight="400" text-anchor="start">Mesophiles</text>
+<text x="590" y="751" font-size="15" fill="#132f42" font-weight="400" text-anchor="start">Only one growth temperature in the abstract</text>
+<path d="M 38 775 H 1102" stroke="#b5c7d1"/>
+<text x="38" y="805" font-size="16" fill="#132f42" font-weight="700" text-anchor="start">Exploratory comparison only. Equilibrium temperatures cannot establish surface conditions or survival.</text>
+<a href="https://www.aanda.org/articles/aa/pdf/2020/08/aa37392-19.pdf#page=8">
+<text x="38" y="832" font-size="15" fill="#466076" font-weight="400" text-anchor="start">Planet estimates from Ducrot et al. (2020), Table 4, assuming zero Bond albedo. Open this SVG to follow study links.</text>
+</a></svg>

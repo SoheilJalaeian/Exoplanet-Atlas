@@ -1,0 +1,12 @@
+assembly,strain_id,group,min_c,max_c,decision,source,locator,optimum_c
+GCA_000012305.1,Psychrobacter arcticus 273-4,Psychrophiles,-10,28,include,https://doi.org/10.1128/JB.01377-08,Introduction - experimentally confirmed range,17
+GCA_000015285.1,Psychromonas ingrahamii 37,Psychrophiles,-12,10,include,https://doi.org/10.1099/ijs.0.64068-0,Abstract - strain 37,
+GCA_000013725.1,Methanococcoides burtonii DSM 6242,Psychrophiles,,29.5,theoretical_minimum,https://www.sciencedirect.com/science/article/pii/S0723202011801177,Abstract - lower estimate is theoretical,23.4
+GCA_000009965.1,Thermococcus kodakarensis KOD1,Hyperthermophiles,60,100,include,https://doi.org/10.1155/2004/204953,Species description - KOD1,85
+GCA_000022365.1,Thermococcus gammatolerans EJ3,Hyperthermophiles,55,95,include,https://doi.org/10.1099/ijs.0.02503-0,Abstract - strain EJ3,88
+GCA_000223395.1,Pyrolobus fumarii 1A,Hyperthermophiles,90,113,include,https://pubmed.ncbi.nlm.nih.gov/9680332/,Abstract - strain 1A,106
+GCA_000023945.1,Halorhabdus utahensis DSM 12940,Mesophiles,17,55,class_conflict,https://doi.org/10.1099/00207713-50-1-183,Pages 186 and 189 - strain AX-2 deposited as DSM 12940,50
+GCA_000698785.1,Nitrososphaera viennensis EN76,Mesophiles,28,47,include,https://doi.org/10.1099/ijs.0.063172-0,Species description - strain EN76,42
+GCA_004799665.1,Halapricum salinum strain CBA1105,Mesophiles,30,45,include,https://doi.org/10.1007/s10482-014-0156-x,Abstract - strain CBA1105,37
+GCA_000347775.1,Marinobacter santoriniensis NKSG1,Mesophiles,,,optimum_only,https://doi.org/10.1099/ijs.0.003145-0,Abstract - NKSG1 optimum interval 35 to 40 C only,
+GCA_003568865.1,Rubrobacter indicoceani SCSIO 08198,Mesophiles,,,single_point,https://doi.org/10.1099/ijsem.0.003018,Abstract - SCSIO 08198 single growth observation at 28 C,

@@ -1,0 +1,26 @@
+# Local environments, credentials and build products
+.venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+.DS_Store
+Thumbs.db
+
+# Keep local source material and derived data out of commits.
+/data/raw/*
+!/data/raw/README.md
+/data/processed/*
+!/data/processed/README.md
+/outputs/*
+!/outputs/README.md
+!/outputs/releases/

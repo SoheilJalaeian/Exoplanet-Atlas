@@ -1,0 +1,58 @@
+[
+  {
+    "source_id": "nasa",
+    "filename": "nasa.csv",
+    "url_or_doi": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2C+hostname%2C+pl_controv_flag%2C+pl_rade%2C+pl_radeerr1%2C+pl_radeerr2%2C+pl_radelim%2C+pl_rade_reflink%2C+pl_bmasse%2C+pl_bmasseerr1%2C+pl_bmasseerr2%2C+pl_bmasselim%2C+pl_bmassprov%2C+pl_bmasse_reflink%2C+pl_eqt%2C+pl_eqterr1%2C+pl_eqterr2%2C+pl_eqtlim%2C+pl_eqt_reflink%2C+pl_insol%2C+pl_insolerr1%2C+pl_insolerr2%2C+pl_insollim%2C+pl_insol_reflink%2C+st_spectype%2C+st_teff+FROM+pscomppars+ORDER+BY+pl_name&format=csv",
+    "version": "PSCompPars 2026-12-19 snapshot",
+    "retrieved_at_utc": "2026-12-19T19:44:06.761275+00:00",
+    "query_or_recipe": "SELECT pl_name, hostname, pl_controv_flag, pl_rade, pl_radeerr1, pl_radeerr2, pl_radelim, pl_rade_reflink, pl_bmasse, pl_bmasseerr1, pl_bmasseerr2, pl_bmasselim, pl_bmassprov, pl_bmasse_reflink, pl_eqt, pl_eqterr1, pl_eqterr2, pl_eqtlim, pl_eqt_reflink, pl_insol, pl_insolerr1, pl_insolerr2, pl_insollim, pl_insol_reflink, st_spectype, st_teff FROM pscomppars ORDER BY pl_name",
+    "sha256": "493f6e409c5c1f81f38551d9426abbf0e710d8b2832162c60ebcee0e1b262893",
+    "license": null,
+    "terms_url": "https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html",
+    "attribution": "NASA Exoplanet Archive, doi:10.26133/NEA13. Agol et al. (2021) and Ducrot et al. (2020).",
+    "redistribution_permitted": null,
+    "redistribution_conditions": null
+  },
+  {
+    "source_id": "safari",
+    "filename": "safari.tsv",
+    "url_or_doi": "https://zenodo.org/records/17148767/files/Extremophiles_metadata.tsv?download=1",
+    "version": "1.0.0",
+    "retrieved_at_utc": "2026-12-19T19:44:05.753646+00:00",
+    "query_or_recipe": "HTTPS GET",
+    "sha256": "a99f45214ef12007b072b29d3467337c3c16f576bacba87078fbb3ebaab60ce2",
+    "license": null,
+    "terms_url": "https://zenodo.org/records/17148767",
+    "attribution": "Safari et al., doi:10.5281/zenodo.17148767",
+    "redistribution_permitted": null,
+    "redistribution_conditions": null
+  },
+  {
+    "source_id": "safari",
+    "filename": "safari.json",
+    "url_or_doi": "https://zenodo.org/api/records/17148767",
+    "version": "1.0.0",
+    "retrieved_at_utc": "2026-12-19T19:44:30.800584+00:00",
+    "query_or_recipe": "HTTPS GET",
+    "sha256": "1ba60b49906d0f43a0ce8ee9a483aeed26a1c02f41c609511e46ecfee1b73696",
+    "license": null,
+    "terms_url": "https://zenodo.org/records/17148767",
+    "attribution": "Safari et al., doi:10.5281/zenodo.17148767",
+    "redistribution_permitted": null,
+    "redistribution_conditions": null
+  },
+  {
+    "source_id": "tempura",
+    "filename": "tempura.html",
+    "url_or_doi": "https://togodb.org/db/tempura",
+    "version": "Landing page only",
+    "retrieved_at_utc": "2026-12-19T19:44:05.857240+00:00",
+    "query_or_recipe": "HTTPS GET",
+    "sha256": "f57947732fcca3dd03ab758949d45f24059593083275f5fafc0b7f00e5da1636",
+    "license": null,
+    "terms_url": "https://togodb.org/db/tempura",
+    "attribution": "Sato et al., doi:10.1264/jsme2.ME20074",
+    "redistribution_permitted": null,
+    "redistribution_conditions": null
+  }
+]

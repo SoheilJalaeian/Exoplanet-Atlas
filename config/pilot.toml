@@ -1,0 +1,11 @@
+# Reviewed system from NASA PSCompPars. Scope is deliberately one host.
+[cohort]
+hostname = "TRAPPIST-1"
+radius_reference = "AGOL_ET_AL__2021"
+temperature_reference = "DUCROT_ET_AL__2020"
+
+[scenario]
+id = "A"
+axis = "temperature_c"
+endpoint = "growth"
+source = "pscomppars.pl_eqt"
