@@ -1,0 +1,5 @@
+assembly,strain_id,group,min_c,max_c,decision,source,locator,optimum_c
+GCA_000306725.1,Methanolobus psychrophilus R15,Psychrophiles,0,25,include,https://pmc.ncbi.nlm.nih.gov/articles/PMC2565969/,Fig. 2 and results - R15 in methanol medium,18
+GCA_001602375.1,Methanoculleus horonobensis strain T10,Mesophiles,25,45,include,https://pubmed.ncbi.nlm.nih.gov/23832970/,Abstract - anaerobic T10 optimum interval 37 to 42 C,
+GCA_000145215.1,Caldicellulosiruptor obsidiansis OB47,Thermophiles,55,85,include,https://pubmed.ncbi.nlm.nih.gov/20023107/,Abstract - anaerobic OB47 type strain ATCC BAA-2073,78
+GCA_000204925.1,Metallosphaera cuprina Ar-4,Thermophiles,55,75,include,https://pubmed.ncbi.nlm.nih.gov/21057050/,Abstract - Ar-4 type strain,65

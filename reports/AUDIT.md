@@ -1,5 +1,7 @@
 # Temperature pilot evidence audit
 
+This historical pilot is frozen. See the [v1 research report](RESEARCH.md) for the expanded sample and catalog scores.
+
 **19 December 2026 · audit-v1** · [Source versions](../data/reference/sources.json) · [Cohort flow](cohort.csv) · [Linkage counts](linkage.csv) · [Comparison](trappist1.csv)
 
 The catalog screen yields **1,066 candidates** across 874 hosts. The scored pilot remains the seven planets with the shared [Ducrot et al. temperature reference](https://www.aanda.org/articles/aa/pdf/2020/08/aa37392-19.pdf#page=8). The larger pool mixes temperature sources and assumptions. None of the three reviewed groups meets the roadmap's minimum sample size for rankings.

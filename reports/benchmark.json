@@ -1,0 +1,214 @@
+{
+  "run_id": "catalog-1.0.0-54bf2ac28471",
+  "seed": 1741,
+  "threads": 1,
+  "splits": {
+    "fold_1": {
+      "training_hosts": 559,
+      "evaluation_hosts": 140,
+      "rows": 688,
+      "fit_seconds": 0.5685,
+      "depth_rounds": [
+        [
+          4,
+          28
+        ],
+        [
+          4,
+          35
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          4,
+          38
+        ]
+      ]
+    },
+    "fold_2": {
+      "training_hosts": 559,
+      "evaluation_hosts": 140,
+      "rows": 688,
+      "fit_seconds": 0.5059,
+      "depth_rounds": [
+        [
+          4,
+          31
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          2,
+          28
+        ],
+        [
+          2,
+          34
+        ]
+      ]
+    },
+    "fold_3": {
+      "training_hosts": 560,
+      "evaluation_hosts": 139,
+      "rows": 684,
+      "fit_seconds": 0.5033,
+      "depth_rounds": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          40
+        ],
+        [
+          2,
+          32
+        ],
+        [
+          2,
+          55
+        ]
+      ]
+    },
+    "fold_4": {
+      "training_hosts": 559,
+      "evaluation_hosts": 140,
+      "rows": 684,
+      "fit_seconds": 0.8179,
+      "depth_rounds": [
+        [
+          4,
+          119
+        ],
+        [
+          2,
+          37
+        ],
+        [
+          4,
+          40
+        ],
+        [
+          2,
+          37
+        ]
+      ]
+    },
+    "fold_5": {
+      "training_hosts": 559,
+      "evaluation_hosts": 140,
+      "rows": 684,
+      "fit_seconds": 0.5096,
+      "depth_rounds": [
+        [
+          4,
+          23
+        ],
+        [
+          2,
+          19
+        ],
+        [
+          2,
+          30
+        ],
+        [
+          2,
+          32
+        ]
+      ]
+    },
+    "M_stars": {
+      "training_hosts": 623,
+      "evaluation_hosts": 76,
+      "rows": 440,
+      "fit_seconds": 0.6927,
+      "depth_rounds": [
+        [
+          4,
+          59
+        ],
+        [
+          4,
+          42
+        ],
+        [
+          4,
+          1
+        ],
+        [
+          4,
+          52
+        ]
+      ]
+    },
+    "warm_offsets": {
+      "training_hosts": 559,
+      "evaluation_hosts": 140,
+      "rows": 346,
+      "fit_seconds": 0.5633,
+      "depth_rounds": [
+        [
+          4,
+          12
+        ],
+        [
+          2,
+          26
+        ],
+        [
+          4,
+          42
+        ],
+        [
+          4,
+          46
+        ]
+      ]
+    },
+    "locked": {
+      "training_hosts": 699,
+      "evaluation_hosts": 175,
+      "rows": 836,
+      "fit_seconds": 0.5372,
+      "depth_rounds": [
+        [
+          2,
+          32
+        ],
+        [
+          2,
+          41
+        ],
+        [
+          2,
+          37
+        ],
+        [
+          2,
+          25
+        ]
+      ]
+    }
+  },
+  "median_batch_ms": {
+    "direct": 0.1217,
+    "xgboost": 2.0997,
+    "temperature_tree": 0.2304
+  },
+  "resources": {
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "logical_cpus": 20,
+    "ram_gib": 31.68,
+    "memory_mib": 231.34,
+    "measurement": "peak working set",
+    "python": "3.14.0",
+    "platform": "Windows"
+  },
+  "elapsed_seconds": 8.744
+}

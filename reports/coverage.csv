@@ -1,0 +1,21 @@
+group,axis,reviewed,records,endpoints,paired,species,studies,scorable,reason
+Psychrophiles,temperature,4,4,growth,3,3,3,3,Exploratory thermal comparison
+Psychrophiles,pH,4,0,,0,0,0,0,No comparable aqueous habitat or medium specified.
+Psychrophiles,salinity,4,0,,0,0,0,0,No habitat composition. Salt definitions and units differ.
+Psychrophiles,pressure,4,0,,0,0,0,0,No paired pressure limits or pressure regime.
+Psychrophiles,radiation,4,0,,0,0,0,0,"No comparable strain endpoint, dose history or exposure duration."
+Mesophiles,temperature,6,6,growth,3,3,3,3,Exploratory thermal comparison
+Mesophiles,pH,6,2,growth,2,2,2,0,No comparable aqueous habitat or medium specified.
+Mesophiles,salinity,6,2,growth,2,2,2,0,No habitat composition. Salt definitions and units differ.
+Mesophiles,pressure,6,0,,0,0,0,0,No paired pressure limits or pressure regime.
+Mesophiles,radiation,6,0,,0,0,0,0,"No comparable strain endpoint, dose history or exposure duration."
+Thermophiles,temperature,2,2,growth,2,2,2,2,Exploratory thermal comparison
+Thermophiles,pH,2,2,growth,2,2,2,0,No comparable aqueous habitat or medium specified.
+Thermophiles,salinity,2,1,growth,1,1,1,0,No habitat composition. Salt definitions and units differ.
+Thermophiles,pressure,2,0,,0,0,0,0,No paired pressure limits or pressure regime.
+Thermophiles,radiation,2,0,,0,0,0,0,"No comparable strain endpoint, dose history or exposure duration."
+Hyperthermophiles,temperature,3,3,growth,3,3,3,3,Exploratory thermal comparison
+Hyperthermophiles,pH,3,1,growth,1,1,1,0,No comparable aqueous habitat or medium specified.
+Hyperthermophiles,salinity,3,1,growth,1,1,1,0,No habitat composition. Salt definitions and units differ.
+Hyperthermophiles,pressure,3,1,growth,0,0,0,0,No paired pressure limits or pressure regime.
+Hyperthermophiles,radiation,3,1,enrichment exposure,0,0,0,0,"No comparable strain endpoint, dose history or exposure duration."

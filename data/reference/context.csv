@@ -1,0 +1,12 @@
+assembly,axis,endpoint,unit,low,high,point,context
+GCA_001602375.1,pH,growth,pH,5.8,8.2,,Anaerobic strain T10
+GCA_001602375.1,salinity,growth,M NaCl,0,1.3,,Molarity kept separate
+GCA_000145215.1,pH,growth,pH,6,8,,Anaerobic strain OB47
+GCA_000204925.1,pH,growth,pH,2.5,5.5,,Strain Ar-4
+GCA_000204925.1,salinity,growth,% w/v NaCl,0,1,,Mass per volume
+GCA_004799665.1,pH,growth,pH,7,8,,CBA1105 salt context
+GCA_004799665.1,salinity,growth,% w/v NaCl,15,30,,Mass per volume
+GCA_000223395.1,pH,growth,pH,4,6.5,,Strain 1A
+GCA_000223395.1,salinity,growth,% salt,1,4,,Basis and salt identity unresolved
+GCA_000223395.1,pressure,growth,kPa,,,25000,Single positive point only. Pressure reference unresolved
+GCA_000022365.1,radiation,enrichment exposure,kGy,,,30,Gamma exposure of enrichments before isolation. No timed strain endpoint

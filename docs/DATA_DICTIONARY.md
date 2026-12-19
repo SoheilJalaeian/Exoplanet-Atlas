@@ -42,9 +42,9 @@ Each [review row](../data/reference/growth.csv) represents one strain and one se
 
 The local `outputs/audit-v1/links.csv` has one row per accession. It preserves both class dimensions, source species and NCBI names, metadata reference, review citation and exact name frequency across the snapshot. The decision is `unreviewed` for a labeled assembly without a link and `no_temperature_label` when only pH is labeled. The [summary](../reports/linkage.csv) counts both under `unlinked`. The `class_check` field is blank without a review. Otherwise it records `consistent`, `conflict`, `ambiguous_boundary` or `no_point_optimum`. Conflicts can coexist with a different exclusion reason. Distinct eligible species labels and study URLs are descriptive counts. No assembly count is used as a strain denominator.
 
-## Result fields
+## Historical pilot result fields
 
-Each row covers one planet and one reviewed group. The only active scenario is thermal reference A, endpoint growth. The [Kelvin conversion](https://www.nist.gov/si-redefinition/kelvin/kelvin-history) leaves the size of the temperature uncertainty unchanged.
+Each row covers one planet and one reviewed group. The pilot scenario is thermal reference A, endpoint growth. The [Kelvin conversion](https://www.nist.gov/si-redefinition/kelvin/kelvin-history) leaves the size of the temperature uncertainty unchanged.
 
 | Field | Calculation or interpretation |
 |---|---|
@@ -57,3 +57,14 @@ Each row covers one planet and one reviewed group. The only active scenario is t
 | `status` | Exploratory for the reviewed sample. A reason replaces the label for insufficient evidence. |
 
 Further work requires original study conditions, exposure duration, taxon identity, duplicate review and comparable measurements for each added axis. No pH, pressure, salinity, radiation or viability values are inferred here.
+
+## Release v1
+
+The [release configuration](../config/release.toml) defines four signed offsets in kelvin, one axis and the growth endpoint. Each run is identified by scope, version and a digest of input, configuration, analysis source and pin-file hashes. The catalog and reference IDs differ even for common rows.
+
+- **planets** joins by `planet`. The candidate cohort uses literature-linked radii. The inferred cohort is always separate. Radius is in Earth radii, equilibrium and signed errors in K, gravity in m/s², insolation in Earth flux units and stellar temperature in K. The first spectral letter groups host types. Unknown values are blank or labeled Unknown. Only the full catalog supplies additional planet context. The original links and complete decision columns remain in the local ledger.
+- **records** combines the pilot and extension. Each eligible strain has one closed interval. Species counts use the first two name tokens for this reviewed set, study counts use distinct URLs. **observations** stores a range or one point in original units and its endpoint and context. Missing duration or exposure details remain unknown. The narrow source key is the assembly and axis. A future second observation on the same axis requires a study-level key.
+- **coverage** counts records and paired bounds within each reviewed group. Thermal pairs must pass all review checks. Other pairs are descriptive original-unit ranges. Scorable counts require a matching environmental scenario. Counts describe only the reviewed subset.
+- **scores** has one row per planet, scenario, group, endpoint and required axis set. Temperature in °C equals equilibrium K + offset K − 273.15. Nonpositive shifted K invalidates the one draw. The denominator is eligible strains times valid draws. Matches use closed intervals. `temperature_outside_pct` counts failures. The score and outside percentage are blank without a denominator. `coverage_pct` is 100 × eligible / reviewed. Status records the quality or insufficient data, with a reason for the latter.
+- **low_pct / high_pct** are extrema over the full signed catalog error span after the offset. Both signed errors and positive absolute temperature across the span are required. This is deterministic sensitivity, with no probability interpretation. **sensitivity** reports extrema across scenario point scores, with spread in percentage points.
+- **benchmark** stores predictions in fractions. Error fields ending in `_pp` use percentage points. Fold assignments partition hosts within each split. See the [model card](../reports/MODEL_CARD.md).

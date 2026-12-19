@@ -1,6 +1,8 @@
 # Extremophile Survival Probability Mapper for Rocky Exoplanets
 
-**Project roadmap · Proposed v1.0 · 10 weeks · One developer, part-time · CPU laptop**
+**Original delivery plan · v1.0**
+
+See the [local release status](PROJECT_STATUS.md) and [research report](reports/RESEARCH.md) for implemented scope, evidence limits and deviations.
 
 [Delivery plan](#2-delivery-plan) · [Data sources](#3-assemble-the-evidence) · [Scenarios and scoring](#4-turn-planetary-properties-into-explicit-scenarios) · [Models](#5-train-and-evaluate-the-models) · [Laptop workflow](#6-build-the-laptop-workflow) · [Release checklist](#7-release-checklist)
 
@@ -187,11 +189,11 @@ outputs/                Versioned scores, exclusions and run manifest
 
 ## 7. Release checklist
 
-- [ ] **Data integrity** — Check keys, units, duplicates, provenance, licenses and bounds. Reconcile the number of candidates included and excluded against the source snapshot.
-- [ ] **Physical checks** — Earth inputs yield about 9.81 m/s². Compare Earth, Mars and Venus with NASA references and explain why equilibrium and surface temperatures can diverge.
-- [ ] **Scoring tests** — Reproduce the worked example. Test inclusive boundaries, no matches, all matches, missing axes, duplicate records and no valid draws. With a fixed cohort and draws, adding a required constraint cannot increase overlap.
-- [ ] **Model audit** — Verify disjoint host groups, reproduce evaluation metrics and document the decision to use the exact calculation or approximation. Report the status of the survival evidence separately.
-- [ ] **Reproducibility** — From a clean checkout, run the offline reference calculation and rebuild a published result from pinned inputs. Check that dashboard values match downloaded rows.
-- [ ] **Research report** — Publish the cohort flow, evidence gaps, scenario comparisons, sensitivity to filtering, model errors, runtime and limitations. Include one well-supported example and one case where no ranking is justified.
+- [ ] **Data integrity** — Check keys, units, duplicates, provenance, licenses and bounds. Reconcile the number of candidates included and excluded against the source snapshot. Keys, bounds and counts passed. Individual provenance and redistribution review remain open.
+- [x] **Physical checks** — Earth inputs yield about 9.81 m/s². Compare Earth, Mars and Venus with NASA references and explain why equilibrium and surface temperatures can diverge.
+- [x] **Scoring tests** — Reproduce the worked example. Test inclusive boundaries, no matches, all matches, missing axes, duplicate records and no valid draws. With a fixed cohort and draws, adding a required constraint cannot increase overlap.
+- [x] **Model audit** — Verify disjoint host groups, reproduce evaluation metrics and document the decision to use the exact calculation or approximation. Report the status of the survival evidence separately.
+- [x] **Reproducibility** — From a clean checkout, run the offline reference calculation and rebuild a published result from pinned inputs. Check that dashboard values match downloaded rows.
+- [x] **Research report** — Publish the cohort flow, evidence gaps, scenario comparisons, sensitivity to filtering, model errors, runtime and limitations. Include one well-supported example and one case where no ranking is justified.
 
-**Start here.** Follow the [current checklist](PROJECT_STATUS.md). Verify the [source register](docs/SOURCE_REGISTER.md), reproduce the TRAPPIST-1 comparison and expand the review before estimating class coverage or ranking planets.
+See the [current checklist](PROJECT_STATUS.md). The local package follows the sparse-evidence fallback and uses a Python server with a JavaScript interface. The release is local. No public tag was pushed.

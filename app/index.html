@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exoplanet Atlas · Extremophile Mapper</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/atlas.css">
+<script defer src="/atlas.js"></script>
+</head>
+<body>
+<header>
+<div class="wrap top">
+<div class="brand"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="18" cy="18" r="11"/><ellipse cx="18" cy="18" rx="18" ry="5" transform="rotate(-34 18 18)"/><circle cx="27" cy="6" r="2" fill="currentColor"/></svg>Exoplanet Atlas</div>
+<nav><button aria-pressed="true" data-tab="map">Map</button><button data-tab="evidence">Evidence</button><button data-tab="methods">Methods</button></nav>
+<span class="version">V1.0 &nbsp; / &nbsp; LOCAL</span>
+</div>
+<div class="hero wrap">
+<canvas id="space" aria-hidden="true"></canvas>
+<div><div class="eyebrow">ASTROBIOLOGY &nbsp; / &nbsp; ROCKY PLANET CANDIDATES</div>
+<h1>Extremophile mapper</h1>
+<p>Compare planetary temperatures with reported growth ranges on Earth.<br>Overlap describes the reviewed sample. Survival probability is unknown.</p></div>
+</div>
+</header>
+<main class="wrap">
+<div role="alert" id="error"></div>
+<section id="map">
+<div class="toolbar">
+<label class="search">Find a planet or host<input type="search" placeholder="Search the catalog…" id="search"></label>
+<label>Radius limit<select id="radius"><option>1.4</option><option selected>1.6</option><option>1.8</option></select></label>
+<label>Temperature<select id="case"></select></label>
+<label>Compare with<select id="compare"><option value="">Off</option></select></label>
+<button id="more" class="outline" aria-expanded="false">Filters +</button>
+<button id="reset">Reset</button>
+</div>
+<div id="advanced" hidden>
+<label>Host type<select id="star"><option value="">All stars</option></select></label>
+<label>Radius source<select id="cohort"><option value="candidate">Literature</option><option value="inferred">Inferred only</option></select></label>
+<label>Temperature source<select id="source"><option value="">All sources</option><option>literature</option><option>catalog</option><option>inferred</option><option>uncertain</option></select></label>
+<label>Evidence quality<select id="quality"><option value="">All evidence</option><option>exploratory</option><option>supported</option></select></label>
+<label class="check"><input type="checkbox" id="hits">At least one match</label>
+</div>
+<div id="workspace">
+<section class="card" id="matrix">
+<div class="title"><div><h2>Growth overlap</h2><div id="count" aria-live="polite">Loading catalog…</div></div>
+<div class="exports"><a id="csv" download>↓ CSV</a><a id="parquet" download>↓ Parquet</a></div></div>
+<div class="legend"><span>0%</span><i></i><span>100%</span><span>— Unknown</span><span>◇ Exploratory</span></div>
+<div id="maps"></div>
+<div class="pager"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button></div>
+</section>
+<aside class="card" id="detail" aria-live="polite"></aside>
+</div>
+</section>
+<section id="evidence" class="card article" hidden></section>
+<section id="methods" class="card article" hidden>
+<h2>Reading the map</h2>
+<p>Each colored cell is the percentage of eligible strains whose reported growth interval contains the scenario temperature. Select any cell to audit the included strains, exclusions and sources. Each strain counts once. Bounds are inclusive. A gray dash means insufficient evidence.</p>
+<h3>Planet selection</h3>
+<p>Radii are in Earth units. The default screen uses uncontested planets with positive, unrestricted, literature-linked radii up to 1.6 Earth radii and a usable equilibrium estimate. Literature links are provisional evidence of measurement. Inferred radii are available separately. The reference system appears first, followed by alphabetical order.</p>
+<h3>Four temperature scenarios</h3>
+<p>Subtract 273.15 from the catalog kelvin value, then add the chosen offset. These shifts have no assigned probabilities. Published estimates can assume different albedos and heat redistribution. Surface conditions are unknown. The error span shows the minimum and maximum overlap anywhere between the two reported error limits. It carries no confidence level.</p>
+<h3>Evidence limits</h3>
+<p>All four samples fall below ten eligible strains. Rankings are withheld. No common time-defined viability endpoint with independent successes and failures was available in these records. The map uses direct interval comparisons. The model benchmark tests approximation error only.</p>
+<h3>Sources and exports</h3>
+<p>Planetary data come from the <a href="https://doi.org/10.26133/NEA13">NASA Exoplanet Archive</a>. Temperature groups follow <a href="https://zenodo.org/records/17148767">Safari et al.</a> Study links appear in the cell details. Downloads include all pages and both visible scenarios under the current filters. See the <a href="/manifest.json">run manifest</a> for versions and hashes.</p>
+</section>
+<footer><span id="run"></span><a href="/manifest.json">Run manifest ↗</a></footer>
+</main>
+</body></html>

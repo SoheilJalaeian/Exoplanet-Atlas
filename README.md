@@ -1,53 +1,54 @@
 # Extremophile Survival Probability Mapper for Rocky Exoplanets
 
-**The first real-data comparison covers all seven TRAPPIST-1 planets.** It checks whether each published equilibrium temperature falls within reported terrestrial growth ranges. These comparisons do not measure surface conditions, survival probabilities or the presence of life.
+**v1.0.0 · Local research dashboard**
 
-[Evidence audit](reports/AUDIT.md) · [Figure with study links](reports/trappist1.svg) · [Results CSV](reports/trappist1.csv) · [Project status and checklist](PROJECT_STATUS.md) · [Sources and study links](docs/SOURCE_REGISTER.md) · [Data dictionary](docs/DATA_DICTIONARY.md) · [Roadmap](ROADMAP.md)
+Explore how four temperature scenarios change the overlap between planetary equilibrium estimates and terrestrial growth intervals. The default catalog contains **1,066 provisional rocky candidates across 874 hosts**. At the nominal temperature, 39 have at least one match. All cells are exploratory. Survival probability and surface conditions remain unknown.
 
-## What the data show
+[Research report](reports/RESEARCH.md) · [Model card](reports/MODEL_CARD.md) · [Five-stressor audit](reports/coverage.csv) · [Reference CSV](reports/reference-v1.csv) · [Sources](docs/SOURCE_REGISTER.md) · [Dictionary](docs/DATA_DICTIONARY.md) · [Status](PROJECT_STATUS.md)
 
-The [NASA archive](https://doi.org/10.26133/NEA13) returned 6,488 planets. I selected one system with a common temperature reference. [Ducrot et al., Table 4](https://www.aanda.org/articles/aa/pdf/2020/08/aa37392-19.pdf#page=8) gives the equilibrium estimates and uncertainties assuming zero Bond albedo. The [Zenodo metadata](https://zenodo.org/records/17148767) supply class labels for the selected strains. Their growth intervals come from separate published reports.
+[![TRAPPIST-1 growth-range overlap under four scenarios](reports/scenarios.svg)](reports/scenarios.svg)
 
-[![Growth ranges and exclusions by strain for seven TRAPPIST-1 planets](reports/trappist1.svg)](reports/trappist1.svg)
+## Open the mapper
 
-The [catalog audit](reports/AUDIT.md) identifies 1,066 provisional candidates at the 1.6 Earth-radius cutoff. Only TRAPPIST-1 has been scored. Its seven nominal temperatures fall outside both reviewed mesophile ranges. The [linkage summary](reports/linkage.csv) distinguishes unreviewed assemblies from reviewed exclusions.
+In the prepared Windows workspace, double-click **Launch Mapper.cmd**. The server binds to the local computer only. Keep its window open while using the map. Press Ctrl+C there to stop it.
 
-**How to check one row.** For TRAPPIST-1 c, subtracting 273.15 from 339.7 K gives 66.55 °C. This lies inside the published intervals for [KOD1](https://doi.org/10.1155/2004/204953) and [EJ3](https://pubmed.ncbi.nlm.nih.gov/12807211/) and below the minimum for [1A](https://pubmed.ncbi.nlm.nih.gov/9680332/). The numerator is two and the denominator is three. The conversion preserves the reported uncertainty of ±3.3 °C. The counts use the nominal value only.
+Try **TRAPPIST-1 d** and choose **+20 K offset** under **Compare with**. Select a colored cell to see its numerator, denominator, cited strains, excluded evidence and error span. The psychrophile count changes from 2/3 to 0/3 while the mesophile count goes from 0/3 to 3/3. CSV and Parquet downloads include every filtered page and both selected scenarios.
 
-**Limits.** Seven of 11 reviewed strains have usable paired bounds and no known class conflict. The [review log](docs/SOURCE_REGISTER.md) explains the four exclusions. A zero means no eligible interval in this small sample contained the estimate. The evidence cannot support class-wide conclusions or rankings.
+### Fresh setup
 
-## Run the calculation
-
-From the project root in PowerShell, create an environment and install the package in editable mode so it can locate the project data. The tested interpreter was Python 3.14.0.
+Use Python 3.14 on Windows for the pinned analysis environment. Run these commands in PowerShell at the project root. An editable install keeps project data and configuration discoverable.
 
 ```powershell
 py -3.14 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
 .\.venv\Scripts\python.exe -m pip install --no-build-isolation --no-deps -e .
+.\.venv\Scripts\python.exe -m app.server --open
 ```
 
-Reproduce the comparison and figure offline using the included [planet](data/reference/planets.csv) and [growth](data/reference/growth.csv) extracts. The commands write the CSV and SVG to [outputs/](outputs/). Four tests skip when the original snapshots are absent.
+Without local snapshots the server uses the seven-planet reference extract, including all four classes and offsets. Use `--reference` to request that mode explicitly, `--port 8766` to change the port or `--bundle outputs/<run-id>` to inspect a specific verified build. See [dashboard notes](app/README.md).
+
+## Reproduce the release
 
 ```powershell
-.\.venv\Scripts\python.exe -m mapper --csv outputs/trappist1.csv
-.\.venv\Scripts\python.exe -m mapper.figure
-.\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider
+$python = ".\.venv\Scripts\python.exe"
+& $python -m mapper.build
+& $python -m pytest -q -p no:cacheprovider
+& $python tools/heatmap.py
 ```
 
-### Optional source verification
+The offline build produces 112 comparisons. [Published rows](reports/reference-v1.csv) are checked by the tests. Tests for raw files and saved benchmark predictions skip when those inputs are absent. The original three-class pilot is frozen separately. Rebuild its [21 rows](reports/trappist1.csv) and [linked figure](reports/trappist1.svg) with `python -m mapper --csv outputs/trappist1.csv` and `python -m mapper.figure`.
 
-These commands require the original snapshots in [data/raw/](data/raw/). Git excludes those files. The [manifest](data/reference/sources.json) records their URLs and hashes. A new NASA query can return a different catalog.
+### Full catalog and benchmark
+
+Keep all four frozen originals under [data/raw](data/raw/README.md). The [manifest](data/reference/sources.json) records URLs, the query, retrieval times and checksums. `python tools/fetch.py --download` attempts to retrieve missing files and saves only exact matches. A live archive or landing page can change. If a digest differs, restore the original snapshot or use the offline reference. The full run fails closed on mismatches.
 
 ```powershell
-.\.venv\Scripts\python.exe -m mapper --verify-raw
-.\.venv\Scripts\python.exe -m mapper.audit
+& $python tools/fetch.py
+& $python -m mapper.build --catalog --benchmark
 ```
 
-## Project layout
+Each build prints a directory under `outputs/`. It contains the run manifest with hashes, planet and score tables in CSV and Parquet, evidence, coverage and sensitivity summaries. The catalog adds planet and assembly ledgers, filter counts and, with `--benchmark`, predictions, groups, metrics, largest errors and machine measurements. Repeating the same inputs reuses the same directory. The catalog includes radius sensitivity up to 1.8 Earth radii and a separate inferred-radius cohort.
 
-- [config/](config/) contains the selected host, references, thermal scenario, original NASA query and a manifest template.
-- [src/mapper/](src/mapper/) contains the calculation and source verification. [tests/](tests/) checks the records, scoring and saved report.
-- [data/processed/](data/processed/) and [outputs/](outputs/) hold derived files and local runs.
-- [reports/](reports/) contains the figure, reviewed results and audit summaries. [app/](app/) is reserved for a future dashboard.
+The app uses direct inclusive interval counts. XGBoost was slower and had larger errors than a temperature-only tree. [Study limitations](reports/RESEARCH.md) explain why no rank, probability or combined-stressor result is issued. The [roadmap](ROADMAP.md) describes the design and [project status](PROJECT_STATUS.md) records the release decisions.
 
-Use [PROJECT_STATUS.md](PROJECT_STATUS.md) for the next action and dated history. Future analyses should preserve missing evidence and cite every numerical input.
+Run `python tools/package.py` for a versioned local ZIP of source, reviewed extracts and reports. It excludes the virtual environment, raw archives and full catalog outputs. No remote release is required.

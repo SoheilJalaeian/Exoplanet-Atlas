@@ -1,0 +1,17 @@
+version = "1.0.0"
+axis = "temperature_c"
+endpoint = "growth"
+source = "pscomppars.pl_eqt"
+unit = "K"
+validity = "Positive absolute temperature after applying the offset"
+assumption = "Uniform hypothetical offsets, no assigned probabilities"
+seed = 1741
+min_strains = 10
+min_species = 3
+min_coverage_pct = 50
+
+[offsets_k]
+A = 0
+B_minus20 = -20
+B_plus20 = 20
+B_plus40 = 40

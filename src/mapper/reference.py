@@ -72,9 +72,11 @@ def class_check(record):
     return "consistent" if record["group"] == expected else "conflict"
 
 
-def reviewed_growth():
+def reviewed_growth(*, expanded=False):
     """Validate the evidence once for both the comparison and the audit."""
     records = rows(REFERENCE / "growth.csv")
+    if expanded:
+        records += rows(REFERENCE / "extension.csv")
     for key in ("assembly", "strain_id"):
         values = {r[key] for r in records}
         if not records or "" in values or len(values) != len(records):
