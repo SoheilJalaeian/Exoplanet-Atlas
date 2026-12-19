@@ -2,6 +2,10 @@
 
 **v1.0.0 · Local research dashboard**
 
+**[Open the dashboard](http://127.0.0.1:8765/)** · [First-time setup](#fresh-setup)
+
+On Windows, double-click `Launch Mapper.cmd` in the project folder first. It starts the local server and opens the dashboard in your browser.
+
 Explore how four temperature scenarios change the overlap between planetary equilibrium estimates and terrestrial growth intervals. The default catalog contains **1,066 provisional rocky candidates across 874 hosts**. At the nominal temperature, 39 have at least one match. All cells are exploratory. Survival probability and surface conditions remain unknown.
 
 [Research report](reports/RESEARCH.md) · [Model card](reports/MODEL_CARD.md) · [Five-stressor audit](reports/coverage.csv) · [Reference CSV](reports/reference-v1.csv) · [Sources](docs/SOURCE_REGISTER.md) · [Dictionary](docs/DATA_DICTIONARY.md) · [Status](PROJECT_STATUS.md)
@@ -10,7 +14,7 @@ Explore how four temperature scenarios change the overlap between planetary equi
 
 ## Open the mapper
 
-In the prepared Windows workspace, double-click **Launch Mapper.cmd**. The server binds to the local computer only. Keep its window open while using the map. Press Ctrl+C there to stop it.
+Keep the launcher window open while using the map. If the browser doesn't open, visit [http://127.0.0.1:8765/](http://127.0.0.1:8765/) on the same computer. If port 8765 is busy, use the address printed in the launcher window. Press Ctrl+C there to stop the server.
 
 Try **TRAPPIST-1 d** and choose **+20 K offset** under **Compare with**. Select a colored cell to see its numerator, denominator, cited strains, excluded evidence and error span. The psychrophile count changes from 2/3 to 0/3 while the mesophile count goes from 0/3 to 3/3. CSV and Parquet downloads include every filtered page and both selected scenarios.
 

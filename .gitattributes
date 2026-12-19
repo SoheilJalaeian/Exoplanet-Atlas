@@ -1,4 +1,5 @@
 * text=auto eol=lf
+*.cmd text eol=crlf
 
 # Preserve the original manifest bytes used by the audit and the CSV writer's line endings.
 data/reference/sources.json text eol=crlf
